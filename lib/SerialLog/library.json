@@ -1,0 +1,5 @@
+{
+  "name": "SerialLog",
+  "version": "1.0.0",
+  "description": "Thread-safe Serial logging macros for FreeRTOS (recursive mutex + unlocked fallback)"
+}
