@@ -36,3 +36,13 @@
 // --- I2C (SIM-DC-Shield 等) ---
 #define BOARD_SDA_PIN               2
 #define BOARD_SCL_PIN               1
+
+// --- External GNSS (u-blox, UART2) ---
+// ヘッダの U0TXD(43)/U0RXD(44)。USB CDC On Boot なので UART0 は空いている。
+// 注意: リセット直後の ROM ブートログが GPIO43 に出る（u-blox は読み捨てる）。
+// Serial1 はモデム (SerialAT) なので使わないこと。
+#define SerialGNSS                  Serial2
+#define GNSS_BAUDRATE               38400   // u-blox UART1 デフォルト
+#define GNSS_RX_PIN                 44      // ESP RX <- GNSS TX
+#define GNSS_TX_PIN                 43      // ESP TX -> GNSS RX
+#define GNSS_RX_BUFFER_SIZE         1024

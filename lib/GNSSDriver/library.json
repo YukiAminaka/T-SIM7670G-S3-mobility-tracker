@@ -1,0 +1,10 @@
+{
+  "name": "GNSSDriver",
+  "version": "0.1.0",
+  "description": "GNSS driver wrapping SparkFun u-blox GNSS v3 (UBX NAV-PVT over UART)",
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "dependencies": {
+    "sparkfun/SparkFun u-blox GNSS v3": "^3.1.1"
+  }
+}
