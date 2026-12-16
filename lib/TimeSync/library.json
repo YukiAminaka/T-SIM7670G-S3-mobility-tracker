@@ -1,0 +1,7 @@
+{
+  "name": "TimeSync",
+  "version": "0.1.0",
+  "description": "UTC wall clock from millis(), anchored to GNSS NAV-PVT time",
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
